@@ -73,7 +73,7 @@ How does Python know which operation comes first? My CLI calculator parses expre
 
 ## 🌱 What I'm working on
 
-- 🐍 **Computer science** — Following a self-directed study plan and practicing Python with [Harvard's CS50P](https://cs50.harvard.edu/python/).
+- 🐍 **Computer science** — Following a self-directed study plan of computer science with CS50X and practicing Python with [Harvard's CS50P](https://cs50.harvard.edu/python/).
 - 📈 **Data analysis** — Building on my advanced Excel skills by learning Power BI and exploring visualization in Python.
 - 🛠️ **Software engineering** — Organizing projects, reviewing AI-generated code and testing how my programs handle unexpected input.
 
