@@ -1,31 +1,86 @@
-# Hi, I'm Gustavo Monteiro (Guga) 👋
+<div align="center">
+  <img src="./assets/guga-skyline.svg" width="100%" alt="Gustavo Monteiro — Python, Web Development and Data">
+  
+  <h2>Hey, I'm Guga! 👋</h2>
 
-I build Python tools and interactive web apps. My experience with spreadsheets and administrative workflows at **Concrejato Engenharia** shapes the problems I like to solve. One question behind my current work is **how can someone explore a spreadsheet without writing code?**
+  <p>I build Python tools and interactive web apps.<br>
+  I'm especially interested in making spreadsheet data easier to explore.</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-monteiro-pedro-3799613ba/)
+  <a href="https://www.linkedin.com/in/gustavo-monteiro-pedro-3799613ba/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge"></a>
+  <a href="https://gugachali.github.io/DEV_CITY/"><img alt="Launch DEV_CITY demo" src="https://img.shields.io/badge/DEV__CITY-Live_Demo-7954D6?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"></a>
+</div>
 
-## What I'm building
+## 🧰 My toolkit
+
+<div align="center">
+  <h4>Programming &amp; web</h4>
+
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&amp;logo=css&amp;logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=15152C">
+
+  <h4>Data &amp; visualization</h4>
+
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=for-the-badge">
+  <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-E53B49?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white">
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white">
+  <img alt="Plotly" src="https://img.shields.io/badge/Plotly-5843A8?style=for-the-badge&amp;logo=plotly&amp;logoColor=white">
+
+  <h4>Version control &amp; business tools</h4>
+
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24233F?style=for-the-badge&amp;logo=github&amp;logoColor=white">
+  <img alt="TOTVS" src="https://img.shields.io/badge/TOTVS-007D91?style=for-the-badge">
+  <img alt="Fluig" src="https://img.shields.io/badge/Fluig-5435AA?style=for-the-badge">
+</div>
+
+## 🚀 Featured projects
+
+### 🌆 [DEV_CITY](https://github.com/GugaChali/DEV_CITY)　·　[Try the live demo ↗](https://gugachali.github.io/DEV_CITY/)
+
+<a href="https://gugachali.github.io/DEV_CITY/"><img src="https://raw.githubusercontent.com/GugaChali/DEV_CITY/main/docs/dev-city-demo.gif" width="100%" alt="DEV_CITY character selector switching between Lucia, Jason and CJ"></a>
+
+Pick a character and the portrait, name and color palette change together. You can also turn a photo into a game-style portrait with Puter. I built the interface with **HTML, CSS and JavaScript** so you can use it with a keyboard, mouse or touchscreen.
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 📊 [AutoDashboard](https://github.com/GugaChali/Autodashboard)
 
-I'm building a **Python** and **Streamlit** app for exploring spreadsheet data. The initial setup is in place. Next up is importing CSV and Excel files, followed by summary statistics, column filters and interactive charts using **pandas** and **Plotly**.
+Can you explore a spreadsheet without writing code? I'm building a Streamlit app to do just that.
 
-### 🌆 [DEV_CITY](https://github.com/GugaChali/DEV_CITY) · [Try the live demo](https://gugachali.github.io/DEV_CITY/)
+**Next up** — CSV and Excel imports, then filters, summary statistics and interactive charts.
 
-Choose a character with a keyboard, mouse or touchscreen and watch the portrait, name and color palette change together. You can also turn a photo into a game-style portrait using **Puter**. I built the responsive interface with **HTML, CSS and JavaScript**.
+<sub>Python · Streamlit · pandas · Plotly</sub>
+
+</td>
+<td width="50%" valign="top">
 
 ### 🧮 [Python Calculator](https://github.com/GugaChali/Calculadora-Python)
 
-I used a command-line calculator to explore how Python understands math expressions. It parses each expression into an **abstract syntax tree** and evaluates it recursively. The project also gave me practice validating input and handling errors.
+How does Python know which operation comes first? My CLI calculator parses expressions into a tree and evaluates it recursively.
 
-## What I'm studying
+**What I practiced** — input validation, recursion and error handling.
 
-- **Computer science** — I'm following a self-directed study plan and practicing Python with [Harvard's CS50P](https://cs50.harvard.edu/python/).
-- **Software engineering** — I'm learning to organize projects, review AI-generated code and test how my programs handle unexpected input.
-- **Data analysis** — I'm building on my advanced Excel skills by learning Power BI and exploring data visualization in Python.
+<sub>Python · Abstract Syntax Trees · CLI</sub>
 
-## Background & goals
+</td>
+</tr>
+</table>
 
-My administrative apprenticeship at **Concrejato Engenharia** has given me experience organizing data and working with **TOTVS** and **Fluig**. I speak Portuguese natively and English at an advanced level.
+## 🌱 What I'm working on
 
-My goal is to earn a bachelor's degree in Computer Science and build an international career in software engineering.
+- 🐍 **Computer science** — Following a self-directed study plan and practicing Python with [Harvard's CS50P](https://cs50.harvard.edu/python/).
+- 📈 **Data analysis** — Building on my advanced Excel skills by learning Power BI and exploring visualization in Python.
+- 🛠️ **Software engineering** — Organizing projects, reviewing AI-generated code and testing how my programs handle unexpected input.
+
+## 👨‍💻 A little more about me
+
+My administrative apprenticeship at **Concrejato Engenharia** has given me experience organizing data and working with **TOTVS** and **Fluig**. My goal is to earn a bachelor's degree in Computer Science and build an international career in software engineering.
+
+<div align="center">
+  <sub>🇧🇷 Portuguese · Native　 |　 🇬🇧 English · Advanced</sub>
+</div>
