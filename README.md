@@ -1,3 +1,5 @@
+<p align="center"><strong>🇺🇸 English</strong> · <a href="https://github.com/GugaChali/GugaChali/blob/main/README.pt-BR.md">🇧🇷 Português</a></p>
+
 <div align="center">
   <img src="./assets/guga-skyline.svg" width="100%" alt="Gustavo Monteiro — Python, Web Development and Data">
   
@@ -73,7 +75,7 @@ How does Python know which operation comes first? My CLI calculator parses expre
 
 ## 🌱 What I'm working on
 
-- 🐍 **Computer science** — Following a self-directed study plan of computer science with CS50X and practicing Python with [Harvard's CS50P](https://cs50.harvard.edu/python/).
+- 🐍 **Computer science** — Following a self-directed study plan with [CS50x](https://cs50.harvard.edu/x/) and practicing Python with [Harvard's CS50P](https://cs50.harvard.edu/python/).
 - 📈 **Data analysis** — Building on my advanced Excel skills by learning Power BI and exploring visualization in Python.
 - 🛠️ **Software engineering** — Organizing projects, reviewing AI-generated code and testing how my programs handle unexpected input.
 
@@ -82,5 +84,5 @@ How does Python know which operation comes first? My CLI calculator parses expre
 My administrative apprenticeship at **Concrejato Engenharia** has given me experience organizing data and working with **TOTVS** and **Fluig**. My goal is to earn a bachelor's degree in Computer Science and build an international career in software engineering.
 
 <div align="center">
-  <sub>🇧🇷 Portuguese · Native　 |　 🇬🇧 English · Advanced(C1)</sub>
+  <sub>🇧🇷 Portuguese · Native　 |　 🇬🇧 English · Advanced (C1)</sub>
 </div>
