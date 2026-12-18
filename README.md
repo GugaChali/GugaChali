@@ -84,5 +84,5 @@ How does Python know which operation comes first? My CLI calculator parses expre
 My administrative apprenticeship at **Concrejato Engenharia** has given me experience organizing data and working with **TOTVS** and **Fluig**. My goal is to earn a bachelor's degree in Computer Science and build an international career in software engineering.
 
 <div align="center">
-  <sub>🇧🇷 Portuguese · Native　 |　 🇬🇧 English · Advanced (C1)</sub>
+  <sub>🇧🇷 Portuguese · Native　 |　 🇬🇧 English · Upper Intermediate(B2)</sub>
 </div>
